@@ -102,6 +102,7 @@ tests/
   test_core.py    # fast, synthetic-data unit tests (no network)
 results/          # generated CSVs + plots (gitignored, regenerate anytime)
 assets/           # a few committed example charts, embedded in this README
+prior-attempt/    # source from the earlier academic assignment this project grew out of
 ```
 
 ## Running tests
@@ -144,4 +145,5 @@ small dataset can dominate at real scale.
 This project revisits the core idea from an earlier academic assignment
 comparing ML algorithm efficiency, rebuilt from scratch with real datasets,
 actually-measured cost metrics (not qualitative labels), and a proper
-benchmarking harness instead of one-off notebooks.
+benchmarking harness instead of one-off notebooks. The original notebooks
+are kept in [`prior-attempt/`](prior-attempt/) for reference.
