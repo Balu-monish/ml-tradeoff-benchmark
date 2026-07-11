@@ -1,0 +1,9 @@
+[project]
+name = "ml-tradeoff-benchmark"
+version = "0.1.0"
+description = "Benchmark scikit-learn classifiers on accuracy vs. compute/energy trade-offs, not just accuracy."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

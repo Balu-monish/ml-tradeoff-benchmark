@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# generated benchmark outputs -- reproducible from `run_benchmark.py`
+results/*.csv
+results/*.png
+!results/.gitkeep
+
+# codecarbon's own logging artifact if save_to_file is ever enabled
+emissions.csv

@@ -1,0 +1,6 @@
+# Enables real energy/CO2 measurement in benchmark/core.py.
+# Kept separate from requirements.txt because codecarbon probes
+# hardware sensors (RAPL/NVML) that aren't available on every
+# machine (e.g. some VMs/CI runners) -- the benchmark degrades
+# gracefully to energy_kwh=None / co2_kg=None without it.
+codecarbon>=2.3
